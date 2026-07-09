@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dental Implants — Nallur Dental & Polyclinic</title>
+<meta name="description" content="Permanent, natural-feeling dental implants at Nallur Dental & Polyclinic. Guided digital implantology, painless placement, and a lifetime of confident smiles." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ===== DESIGN SYSTEM — Nallur "Nordic Precision" ===== */
+:root{
+  --primary:#0F766E;--secondary:#1E3A5F;--accent:#2DD4BF;
+  --bg:#F8FAFC;--surface:#FFFFFF;--mint:#F0FDFA;--soft-blue:#EEF7FF;
+  --text:#0F172A;--text-2:#475569;--border:#E2E8F0;
+  --radius:28px;--radius-sm:18px;
+  --shadow-sm:0 1px 2px rgba(15,23,42,.04),0 4px 16px rgba(15,23,42,.04);
+  --shadow:0 8px 30px rgba(15,23,42,.06),0 2px 8px rgba(15,23,42,.04);
+  --shadow-lg:0 30px 60px -20px rgba(15,23,42,.18),0 12px 30px -12px rgba(15,118,110,.12);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font-sans:'Inter',system-ui,sans-serif;--font-serif:'Fraunces',Georgia,serif;
+  --maxw:1220px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden;position:relative}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+::selection{background:var(--accent);color:#04302b}
+
+.mesh{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.mesh span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.mesh .m1{width:60vw;height:60vw;left:-15vw;top:-20vw;background:radial-gradient(circle,#2DD4BF55,transparent 60%)}
+.mesh .m2{width:50vw;height:50vw;right:-15vw;top:30vh;background:radial-gradient(circle,#1E3A5F33,transparent 60%)}
+.mesh .m3{width:55vw;height:55vw;left:10vw;bottom:-25vw;background:radial-gradient(circle,#0F766E33,transparent 60%)}
+.spotlight{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px circle at var(--mx,50%) var(--my,50%),rgba(45,212,191,.07),transparent 45%)}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:200;background:linear-gradient(90deg,var(--primary),var(--accent))}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--primary)}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--primary);opacity:.5}
+.center .eyebrow::before{display:none}
+h1,h2,h3{font-family:var(--font-serif);font-weight:400;line-height:1.06;letter-spacing:-.02em}
+h2.section-title{font-size:clamp(2rem,4.2vw,3.2rem);margin-top:14px}
+.lead{color:var(--text-2);font-size:clamp(1rem,1.4vw,1.14rem);max-width:58ch}
+
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:100px;font-weight:600;font-size:15px;cursor:pointer;border:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s;will-change:transform}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 12px 30px -8px rgba(15,118,110,.5)}
+.btn-primary:hover{box-shadow:0 18px 42px -10px rgba(15,118,110,.6)}
+.btn-ghost{background:rgba(255,255,255,.6);color:var(--text);border:1px solid var(--border);backdrop-filter:blur(12px)}
+.btn-ghost:hover{background:#fff}
+.btn-wa{background:#25D366;color:#fff}
+.btn .arrow{transition:transform .35s var(--ease)}
+.btn:hover .arrow{transform:translateX(4px)}
+.magnetic{display:inline-block}
+
+section{position:relative;padding:96px 0}
+.sec-head{max-width:660px;margin-bottom:52px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.reveal{opacity:0;transform:translateY(28px)}
+
+/* ===== NAV ===== */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:100}
+.nav-inner{margin:16px auto 0;max-width:var(--maxw);padding:0 12px}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 14px 12px 22px;border-radius:100px;background:rgba(255,255,255,.6);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.7);box-shadow:var(--shadow-sm);transition:.4s var(--ease)}
+.nav-scrolled .nav-bar{background:rgba(255,255,255,.85);box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600}
+.brand .mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff}
+.brand .mark svg{width:20px;height:20px}
+.brand .name{font-family:var(--font-serif);font-size:18px;line-height:1}
+.brand .sub{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--text-2);font-weight:500}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{padding:9px 14px;border-radius:100px;font-size:14px;font-weight:500;color:var(--text-2);transition:.25s}
+.nav-links a:hover{color:var(--text);background:rgba(15,118,110,.07)}
+.breadcrumb-back{font-size:13px;color:var(--text-2);display:flex;align-items:center;gap:6px}
+@media(max-width:960px){.nav-links{display:none}}
+
+/* ===== HERO ===== */
+.hero{padding:150px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:100px;background:rgba(255,255,255,.7);border:1px solid var(--border);backdrop-filter:blur(10px);box-shadow:var(--shadow-sm);margin-bottom:24px;font-size:13px;font-weight:500;color:var(--text-2)}
+.hero-badge b{color:var(--primary)}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem)}
+.hero h1 .grad{background:linear-gradient(120deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:22px 0 30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-visual{position:relative;height:500px}
+.hero-photo{position:absolute;inset:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.6)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo .shine{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-120%);animation:shine 5.5s var(--ease) infinite 1.5s}
+@keyframes shine{0%{transform:translateX(-120%)}25%,100%{transform:translateX(120%)}}
+.hero-float{position:absolute;bottom:-26px;left:26px;right:26px;display:flex;gap:12px;padding:14px;border-radius:22px;background:rgba(255,255,255,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.7);box-shadow:var(--shadow-lg)}
+.hero-float .cell{flex:1;text-align:center}
+.hero-float .cell .k{font-family:var(--font-serif);font-size:20px;color:var(--secondary)}
+.hero-float .cell .l{font-size:11px;color:var(--text-2)}
+.hero-float .cell + .cell{border-left:1px solid var(--border)}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr;gap:60px}.hero-visual{height:400px}}
+
+/* stat bar */
+.statbar{margin-top:70px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.statbar .st{padding:24px 20px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);text-align:center;transition:.4s var(--ease)}
+.statbar .st:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.statbar .st .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin:0 auto 12px;background:var(--mint);color:var(--primary)}
+.statbar .st .v{font-family:var(--font-serif);font-size:1.5rem;color:var(--text);line-height:1}
+.statbar .st .l{font-size:12px;color:var(--text-2);margin-top:6px}
+@media(max-width:900px){.statbar{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.statbar{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== OVERVIEW ===== */
+.ov{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ov-visual{position:relative;border-radius:var(--radius);overflow:hidden;height:480px;box-shadow:var(--shadow-lg)}
+.ov-visual img{width:100%;height:100%;object-fit:cover}
+.ov-q{margin-bottom:26px}
+.ov-q h3{font-size:1.35rem;display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.ov-q h3 .b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--soft-blue);color:var(--secondary);flex-shrink:0}
+.ov-q p{color:var(--text-2);font-size:15px;padding-left:46px}
+.benefits-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.benefits-chips span{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:100px;background:var(--mint);border:1px solid #cdeee7;font-size:13.5px;font-weight:500;color:var(--primary)}
+@media(max-width:900px){.ov{grid-template-columns:1fr;gap:40px}.ov-visual{height:340px;order:-1}}
+
+/* ===== SIGNS ===== */
+.signs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sign{position:relative;padding:30px 26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);overflow:hidden;transition:.4s var(--ease);cursor:default}
+.sign::after{content:"";position:absolute;inset:0;opacity:0;transition:.5s;background:radial-gradient(340px circle at var(--gx,50%) var(--gy,0%),rgba(45,212,191,.12),transparent 60%)}
+.sign:hover::after{opacity:1}
+.sign:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.sign .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:linear-gradient(135deg,#fff,var(--mint));border:1px solid var(--border);color:var(--primary);position:relative;z-index:2}
+.sign h4{font-size:1.12rem;font-weight:600;font-family:var(--font-sans);position:relative;z-index:2}
+.sign p{color:var(--text-2);font-size:13.8px;margin-top:7px;position:relative;z-index:2}
+@media(max-width:860px){.signs-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.signs-grid{grid-template-columns:1fr}}
+
+/* ===== WHY CHOOSE ===== */
+.why{background:linear-gradient(160deg,#0d2c4a,#0f3d47);border-radius:calc(var(--radius) + 8px);padding:64px;color:#fff;position:relative;overflow:hidden}
+.why .glow{position:absolute;width:40vw;height:40vw;border-radius:50%;filter:blur(90px);opacity:.35}
+.why .g1{background:var(--accent);top:-12vw;right:-6vw}.why .g2{background:#1E3A5F;bottom:-16vw;left:-6vw}
+.why .sec-head{position:relative;z-index:2}
+.why h2,.why .eyebrow{color:#fff}.why .eyebrow::before{background:var(--accent)}.why .eyebrow{color:var(--accent)}
+.why .lead{color:rgba(255,255,255,.72)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:2}
+.wc{padding:28px 24px;border-radius:var(--radius-sm);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);transition:.4s var(--ease)}
+.wc:hover{background:rgba(45,212,191,.1);border-color:rgba(45,212,191,.45);transform:translateY(-6px);box-shadow:0 0 40px -8px rgba(45,212,191,.4)}
+.wc .ic{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;margin-bottom:16px;background:rgba(45,212,191,.15);color:var(--accent)}
+.wc h4{font-size:1.1rem;font-family:var(--font-sans);font-weight:600}
+.wc p{color:rgba(255,255,255,.6);font-size:13.6px;margin-top:8px}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr 1fr}.why{padding:44px 30px}}
+@media(max-width:540px){.why-grid{grid-template-columns:1fr}}
+
+/* ===== HOW IT WORKS (timeline) ===== */
+.how{position:relative}
+.how-track{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.how-svg{position:absolute;top:38px;left:0;width:100%;height:4px;overflow:visible;z-index:0}
+.how-step{position:relative;text-align:center;z-index:2}
+.how-step .node{width:76px;height:76px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);color:var(--primary);transition:.4s var(--ease);position:relative}
+.how-step .node .num{position:absolute;top:-6px;right:-6px;width:26px;height:26px;border-radius:50%;background:var(--secondary);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;font-family:var(--font-sans)}
+.how-step:hover .node{background:var(--primary);color:#fff;transform:scale(1.06)}
+.how-step h4{font-size:1.02rem;font-weight:600;font-family:var(--font-sans)}
+.how-step p{color:var(--text-2);font-size:13px;margin-top:6px}
+@media(max-width:900px){.how-track{grid-template-columns:1fr 1fr 1fr}.how-svg{display:none}}
+@media(max-width:520px){.how-track{grid-template-columns:1fr 1fr}}
+
+/* ===== TECHNOLOGY ===== */
+.tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tc{border-radius:var(--radius);overflow:hidden;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);transition:.45s var(--ease)}
+.tc:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
+.tc .ph{height:150px;overflow:hidden;position:relative}
+.tc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.tc:hover .ph img{transform:scale(1.09)}
+.tc .meta{padding:18px 20px}
+.tc .meta h4{font-size:1.05rem;font-family:var(--font-sans);font-weight:600}
+.tc .meta p{color:var(--text-2);font-size:13px;margin-top:6px}
+@media(max-width:900px){.tech-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tech-grid{grid-template-columns:1fr}}
+
+/* ===== BENEFITS ===== */
+.ben-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ben{padding:28px 24px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);transition:.4s var(--ease)}
+.ben:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent;background:var(--mint)}
+.ben .ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff}
+.ben h4{font-size:1.05rem;font-family:var(--font-sans);font-weight:600}
+.ben p{color:var(--text-2);font-size:13px;margin-top:6px}
+@media(max-width:900px){.ben-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ben-grid{grid-template-columns:1fr}}
+
+/* ===== BEFORE/AFTER ===== */
+.ba-wrap{max-width:840px;margin:0 auto}
+.ba{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);user-select:none;aspect-ratio:16/10;touch-action:none;cursor:ew-resize}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after{clip-path:inset(0 0 0 var(--split,50%))}
+.ba .lbl{position:absolute;top:16px;padding:6px 14px;border-radius:100px;font-size:12px;font-weight:600;background:rgba(15,23,42,.6);color:#fff;backdrop-filter:blur(6px)}
+.ba .lbl.b{left:16px}.ba .lbl.a{right:16px}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--split,50%);width:3px;background:#fff;box-shadow:0 0 10px rgba(0,0,0,.3);transform:translateX(-50%)}
+.ba .handle .grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:var(--shadow-lg);display:grid;place-items:center;color:var(--primary)}
+.ba-hint{text-align:center;color:var(--text-2);font-size:13px;margin-top:16px}
+
+/* ===== SUITABILITY ===== */
+.suit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.suit-col{border-radius:var(--radius);border:1px solid var(--border);overflow:hidden;background:var(--surface);box-shadow:var(--shadow-sm)}
+.suit-col .top{padding:22px 26px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:1.1rem;font-family:var(--font-serif)}
+.suit-col.ok .top{background:var(--mint);color:var(--primary)}
+.suit-col.no .top{background:#fef2f2;color:#b91c1c}
+.exp{border-top:1px solid var(--border)}
+.exp button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 26px;background:none;border:0;cursor:pointer;text-align:left;font-size:14.5px;font-weight:500;color:var(--text);transition:.25s}
+.exp button:hover{background:var(--bg)}
+.exp .sign-i{width:26px;height:26px;border-radius:50%;border:1px solid var(--border);display:grid;place-items:center;flex-shrink:0;transition:.35s var(--ease);color:var(--primary);font-size:14px}
+.exp.open .sign-i{transform:rotate(45deg);background:var(--primary);color:#fff;border-color:transparent}
+.exp .body{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.exp .body p{padding:0 26px 18px;color:var(--text-2);font-size:13.6px}
+@media(max-width:760px){.suit{grid-template-columns:1fr}}
+
+/* ===== DURATION ===== */
+.dur{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.dur::before{content:"";position:absolute;top:28px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,transparent,var(--border),var(--border),transparent)}
+.dstep{text-align:center;position:relative}
+.dstep .dot{width:58px;height:58px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);color:var(--primary);position:relative;z-index:2;transition:.4s var(--ease)}
+.dstep:hover .dot{background:var(--primary);color:#fff;transform:scale(1.08)}
+.dstep .t{font-family:var(--font-serif);font-size:1.4rem;color:var(--secondary)}
+.dstep .l{font-size:13px;color:var(--text-2);margin-top:4px}
+@media(max-width:760px){.dur{grid-template-columns:1fr 1fr}.dur::before{display:none}}
+
+/* ===== FAQ ===== */
+.faq{max-width:820px;margin:0 auto}
+.q{border-bottom:1px solid var(--border)}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;background:none;border:0;cursor:pointer;text-align:left;font-family:var(--font-serif);font-size:1.2rem;color:var(--text);transition:.25s}
+.q button:hover{color:var(--primary)}
+.q .sn{width:34px;height:34px;border-radius:50%;border:1px solid var(--border);display:grid;place-items:center;flex-shrink:0;transition:.35s var(--ease);color:var(--primary)}
+.q.open .sn{transform:rotate(45deg);background:var(--primary);color:#fff;border-color:transparent}
+.q .ans{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.q .ans p{padding:0 4px 26px;color:var(--text-2);font-size:15px;max-width:72ch}
+
+/* ===== TESTIMONIALS ===== */
+.tst{overflow:hidden}
+.tmarq{display:flex;gap:20px;width:max-content;animation:scrollx 46s linear infinite}
+.tst:hover .tmarq{animation-play-state:paused}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.tcard{width:360px;padding:26px;border-radius:var(--radius);background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(160%);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow);white-space:normal}
+.tcard .stars{color:#f5b301;letter-spacing:2px;font-size:14px}
+.tcard p{font-size:14.4px;margin:12px 0 16px;line-height:1.6}
+.tcard .who{display:flex;align-items:center;gap:12px}
+.tcard .who i{width:44px;height:44px;border-radius:50%;background-size:cover;background-position:center;position:relative}
+.tcard .who i.vid::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;background:rgba(15,118,110,.55);color:#fff;font-size:12px;border-radius:50%}
+.tcard .who b{font-size:14px}.tcard .who small{color:var(--text-2);font-size:12px;display:block}
+
+/* ===== SPECIALIST ===== */
+.spec{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--border);background:var(--surface)}
+.spec-photo{position:relative;min-height:440px}
+.spec-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spec-photo .tag{position:absolute;left:18px;bottom:18px;padding:8px 15px;border-radius:100px;font-size:12.5px;font-weight:600;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);color:var(--primary)}
+.spec-body{padding:48px 44px}
+.spec-body h3{font-size:2rem}
+.spec-body .role{color:var(--primary);font-weight:600;font-size:14.5px;margin:6px 0 20px}
+.spec-body .desc{color:var(--text-2);font-size:15px;margin-bottom:24px}
+.spec-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
+.spec-stats .s{padding:16px 18px;border-radius:14px;background:var(--bg);border:1px solid var(--border)}
+.spec-stats .s .k{font-family:var(--font-serif);font-size:1.3rem;color:var(--secondary)}
+.spec-stats .s .v{font-size:12.5px;color:var(--text-2)}
+@media(max-width:820px){.spec{grid-template-columns:1fr}.spec-photo{min-height:320px}.spec-body{padding:36px 30px}}
+
+/* ===== RELATED ===== */
+.rel-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.rel{border-radius:var(--radius-sm);overflow:hidden;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);transition:.4s var(--ease)}
+.rel:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.rel .ph{height:120px;overflow:hidden}
+.rel .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.rel:hover .ph img{transform:scale(1.1)}
+.rel .m{padding:16px 18px}
+.rel .m h4{font-size:1rem;font-family:var(--font-sans);font-weight:600}
+.rel .m span{font-size:12.5px;color:var(--primary);font-weight:600;display:inline-flex;gap:5px;margin-top:6px}
+@media(max-width:900px){.rel-grid{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:520px){.rel-grid{grid-template-columns:1fr 1fr}}
+
+/* ===== FINAL CTA ===== */
+.cta-final{position:relative;padding:60px;border-radius:calc(var(--radius) + 8px);overflow:hidden;text-align:center;background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(160%);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow-lg)}
+.cta-final .glow{position:absolute;width:36vw;height:36vw;border-radius:50%;filter:blur(80px);opacity:.4}
+.cta-final .cg1{background:var(--accent);top:-14vw;left:10vw}.cta-final .cg2{background:var(--secondary);bottom:-16vw;right:10vw;opacity:.25}
+.cta-final h2{font-size:clamp(2rem,4.4vw,3.2rem);position:relative}
+.cta-final p{color:var(--text-2);max-width:52ch;margin:16px auto 30px;position:relative}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+@media(max-width:600px){.cta-final{padding:44px 26px}}
+
+/* floating dock */
+.dock{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:120;display:flex;gap:10px;padding:10px;border-radius:100px;background:rgba(255,255,255,.8);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.7);box-shadow:var(--shadow-lg);transition:.5s var(--ease)}
+.dock.hide{transform:translateX(-50%) translateY(120px);opacity:0}
+.dock a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:100px;font-size:14px;font-weight:600}
+.dock .d-book{background:var(--primary);color:#fff}
+.dock .d-call{background:var(--bg);color:var(--text);border:1px solid var(--border)}
+.dock .d-wa{background:#25D366;color:#fff}
+@media(max-width:600px){.dock a span{display:none}.dock a{padding:14px}}
+
+footer{background:#0b1220;color:#8b98ac;padding:40px 0;text-align:center;font-size:13.5px;margin-top:40px}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+
+<div class="mesh"><span class="m1"></span><span class="m2"></span><span class="m3"></span></div>
+<div class="spotlight" id="spot"></div>
+<canvas id="particles"></canvas>
+<div class="progress" id="prog"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner"><div class="nav-bar">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-2.5 0-3.8 1.2-5 1.2S4.5 3.6 3.4 4.6C2 5.9 2.6 9 3.4 12c.7 2.7 1.3 6 2.6 7 .9.7 1.6-.4 1.9-2.2.3-1.7.7-3 2.1-3s1.8 1.3 2.1 3c.3 1.8 1 2.9 1.9 2.2 1.3-1 1.9-4.3 2.6-7 .8-3 1.4-6.1 0-7.4C15.5 3.6 14.5 3 12 3Z" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span><span class="name">Nallur</span><span class="sub">Dental · Polyclinic</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#overview">Overview</a><a href="#how">How it works</a><a href="#tech">Technology</a>
+      <a href="#results">Results</a><a href="#faq">FAQ</a><a href="#specialist">Specialist</a>
+    </nav>
+    <a href="#book" class="btn btn-primary magnetic">Book a Visit <span class="arrow">→</span></a>
+  </div></div>
+</header>
+
+<!-- 1 · HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge"><b>Dental Implants</b> &nbsp;·&nbsp; Guided digital implantology</div>
+        <h1 class="split">Teeth that feel<br>truly <span class="grad">your own.</span></h1>
+        <p class="lead">Permanent, natural-looking replacements for missing teeth — placed with computer-guided precision, gently, and built to last a lifetime.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary magnetic">Book appointment <span class="arrow">→</span></a>
+          <a href="tel:+919876543210" class="btn btn-ghost magnetic">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            Call now</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" data-parallax="0.1">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1000&q=80" alt="Dental implant treatment">
+          <div class="shine"></div>
+        </div>
+        <div class="hero-float">
+          <div class="cell"><div class="k">98.7%</div><div class="l">Success rate</div></div>
+          <div class="cell"><div class="k">1 Day</div><div class="l">Placement</div></div>
+          <div class="cell"><div class="k">4.9★</div><div class="l">Google</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- stat bar -->
+    <div class="statbar">
+      <div class="st reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 7v5l3 3M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <div class="v">60–90 min</div><div class="l">Treatment time</div></div>
+      <div class="st reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <div class="v">2–3 days</div><div class="l">Recovery time</div></div>
+      <div class="st reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 12h8M9 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <div class="v">Minimal</div><div class="l">Pain level</div></div>
+      <div class="st reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m9 12 2 2 4-4M12 3 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="v" data-count="98.7" data-suffix="%" data-dec="1">0</div><div class="l">Success rate</div></div>
+      <div class="st reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.2l1-5.8L3.5 9.2l5.9-.9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+        <div class="v">4.9 / 5</div><div class="l">Google rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · OVERVIEW -->
+<section id="overview">
+  <div class="wrap">
+    <div class="ov">
+      <div>
+        <div class="sec-head reveal" style="margin-bottom:30px">
+          <span class="eyebrow">The Overview</span>
+          <h2 class="section-title">A missing tooth, quietly made whole again.</h2>
+        </div>
+        <div class="ov-q reveal">
+          <h3><span class="b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9.09 9a3 3 0 1 1 5.83 1c0 2-3 3-3 3M12 17h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>What is it?</h3>
+          <p>A dental implant is a tiny titanium post that replaces the root of a lost tooth. A lifelike ceramic crown sits on top — so it looks, feels and works exactly like a natural tooth.</p>
+        </div>
+        <div class="ov-q reveal">
+          <h3><span class="b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm14 10v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11" stroke="currentColor" stroke-width="1.6"/></svg></span>Who needs it?</h3>
+          <p>Anyone with one or more missing teeth, a failing tooth beyond repair, or loose dentures that no longer feel secure. It's the closest thing to getting your own tooth back.</p>
+        </div>
+        <div class="ov-q reveal">
+          <h3><span class="b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2v4m0 12v4M2 12h4m12 0h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Why it matters</h3>
+          <p>Gaps don't just affect your smile — the jawbone shrinks and nearby teeth drift. An implant preserves the bone and protects the teeth you still have.</p>
+        </div>
+        <div class="benefits-chips reveal">
+          <span>✓ Preserves jawbone</span><span>✓ No damage to neighbours</span><span>✓ Chew anything</span><span>✓ Lasts decades</span>
+        </div>
+      </div>
+      <div class="ov-visual reveal">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=900&q=80" alt="Implant consultation">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · SIGNS -->
+<section id="signs">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Listen to your smile</span>
+      <h2 class="section-title">Signs you may need an implant.</h2>
+      <p class="lead" style="margin:16px auto 0">If any of these feel familiar, it's worth a conversation — early care is simpler care.</p>
+    </div>
+    <div class="signs-grid">
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3c-2.5 0-3.8 1.2-5 1.2S4.5 3.6 3.4 4.6C2 5.9 2.6 9 3.4 12c.7 2.7 1.3 6 2.6 7 .9.7 1.6-.4 1.9-2.2.3-1.7.7-3 2.1-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div><h4>Missing tooth</h4><p>One or more gaps that make you hide your smile or avoid certain foods.</p></div>
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Pain while chewing</h4><p>Discomfort or pressure when biting down on a weak or damaged tooth.</p></div>
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Bleeding gums</h4><p>Gums that bleed or recede — often an early sign of tooth loss ahead.</p></div>
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 20 20 4M9 4H4v5m11 11h5v-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Loose dentures</h4><p>Removable dentures that slip, click or make eating and speaking hard.</p></div>
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Zm-2 8 4 4m0-4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Broken tooth</h4><p>A cracked or badly decayed tooth that can no longer be saved.</p></div>
+      <div class="sign reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l3 8 4-16 3 8h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h4>Shifting bite</h4><p>Teeth drifting into a gap, changing how your bite feels or looks.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · WHY CHOOSE -->
+<section id="why">
+  <div class="wrap">
+    <div class="why">
+      <span class="glow g1"></span><span class="glow g2"></span>
+      <div class="sec-head reveal" style="max-width:600px">
+        <span class="eyebrow">Why Nallur</span>
+        <h2 class="section-title">Precision you can feel. Care you can trust.</h2>
+        <p class="lead" style="margin-top:16px">Every implant is planned digitally, placed by a specialist, and delivered to international standards.</p>
+      </div>
+      <div class="why-grid">
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM8 14l-2 7 6-3 6 3-2-7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><h4>Experienced Specialists</h4><p>Implant surgeons with 15+ years and thousands of placements behind them.</p></div>
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0H5a2 2 0 0 1-2-2v-4m6 6h10a2 2 0 0 0 2-2v-4" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Advanced Technology</h4><p>3D CBCT planning and guided surgery for pinpoint, predictable results.</p></div>
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>International Protocols</h4><p>Care that follows global best-practice standards, start to finish.</p></div>
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Zm-3-10 2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Rigorous Sterilization</h4><p>Hospital-grade, class-B sterilization for total peace of mind.</p></div>
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7V5a1 1 0 0 1 1-1h3m8 0h3a1 1 0 0 1 1 1v2M4 17v2a1 1 0 0 0 1 1h3m8 0h3a1 1 0 0 0 1-1v-2M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Digital Diagnosis</h4><p>See your plan in 3D before we begin — no guesswork, full clarity.</p></div>
+        <div class="wc reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Personalized Care</h4><p>An unhurried plan shaped entirely around your smile and comfort.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · HOW IT WORKS -->
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The Process</span>
+      <h2 class="section-title">Six calm steps to a whole smile.</h2>
+    </div>
+    <div class="how-track">
+      <svg class="how-svg" id="howSvg" preserveAspectRatio="none"><path id="howPath" d="M0 2 H2000" stroke="var(--accent)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <div class="how-step reveal"><div class="node"><span class="num">1</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Consultation</h4><p>We listen, examine and discuss your goals.</p></div>
+      <div class="how-step reveal"><div class="node"><span class="num">2</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 7V5a1 1 0 0 1 1-1h3m8 0h3a1 1 0 0 1 1 1v2M4 17v2a1 1 0 0 0 1 1h3m8 0h3a1 1 0 0 0 1-1v-2M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Digital Scan</h4><p>A 3D CBCT scan maps your bone precisely.</p></div>
+      <div class="how-step reveal"><div class="node"><span class="num">3</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9l-6-6H9Zm0 0v6h6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Treatment Planning</h4><p>We design the exact position virtually.</p></div>
+      <div class="how-step reveal"><div class="node"><span class="num">4</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Procedure</h4><p>Painless, guided placement in one visit.</p></div>
+      <div class="how-step reveal"><div class="node"><span class="num">5</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Recovery</h4><p>Gentle healing as the implant integrates.</p></div>
+      <div class="how-step reveal"><div class="node"><span class="num">6</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="m9 12 2 2 4-4M12 3 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Follow-up</h4><p>Crown fitted and lifelong check-ins.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · TECHNOLOGY -->
+<section id="tech">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Technology Used</span>
+      <h2 class="section-title">The precision behind the promise.</h2>
+    </div>
+    <div class="tech-grid">
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&q=80" alt="CBCT"></div><div class="meta"><h4>3D CBCT Scanner</h4><p>Low-dose volumetric imaging of bone and nerves.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=600&q=80" alt="Digital X-Ray"></div><div class="meta"><h4>Digital X-Ray</h4><p>Instant, ultra-low-radiation diagnostic images.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600&q=80" alt="Intraoral Scanner"></div><div class="meta"><h4>Intra-Oral Scanner</h4><p>Comfortable digital impressions — no putty.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80" alt="Laser"></div><div class="meta"><h4>Laser Dentistry</h4><p>Minimally invasive, faster-healing soft-tissue work.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&q=80" alt="Microscope"></div><div class="meta"><h4>Surgical Microscope</h4><p>High-magnification precision for flawless placement.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=600&q=80" alt="CAD CAM"></div><div class="meta"><h4>CAD / CAM Milling</h4><p>Custom ceramic crowns designed and milled in-house.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80" alt="RVG"></div><div class="meta"><h4>RVG Sensor</h4><p>Real-time radiographic imaging chairside.</p></div></div>
+      <div class="tc reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1583912267550-d6c2ac3196c0?w=600&q=80" alt="Sterilization"></div><div class="meta"><h4>Sterilization Unit</h4><p>Class-B autoclave for hospital-grade hygiene.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · BENEFITS -->
+<section id="benefits">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Treatment Benefits</span>
+      <h2 class="section-title">Why patients love their implants.</h2>
+    </div>
+    <div class="ben-grid">
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3c-2.5 0-3.8 1.2-5 1.2S4.5 3.6 3.4 4.6C2 5.9 2.6 9 3.4 12c.7 2.7 1.3 6 2.6 7 .9.7 1.6-.4 1.9-2.2.3-1.7.7-3 2.1-3s1.8 1.3 2.1 3c.3 1.8 1 2.9 1.9 2.2 1.3-1 1.9-4.3 2.6-7 .8-3 1.4-6.1 0-7.4C15.5 3.6 14.5 3 12 3Z" stroke="currentColor" stroke-width="1.5"/></svg></div><h4>Natural Appearance</h4><p>Ceramic crowns indistinguishable from real teeth.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6"/></svg></div><h4>Long Lasting</h4><p>With good care, implants can last a lifetime.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.6"/></svg></div><h4>Pain Relief</h4><p>Ends the discomfort of failing or missing teeth.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Improved Smile</h4><p>A complete, confident smile you'll want to share.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l3 8 4-16 3 8h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h4>Better Chewing</h4><p>Bite and enjoy any food with full strength.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m12 2 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.2l1-5.8L3.5 8.2l5.9-.9L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h4>Improved Confidence</h4><p>Speak, laugh and eat without a second thought.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h4>Easy Maintenance</h4><p>Care for them just like your natural teeth.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><h4>Protects Bone</h4><p>Stimulates the jaw, preventing bone loss.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · BEFORE & AFTER -->
+<section id="results">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Real Transformations</span>
+      <h2 class="section-title">Before &amp; after, in your control.</h2>
+      <p class="lead" style="margin:16px auto 0">Drag the handle to reveal the change. Real results from patients treated at Nallur.</p>
+    </div>
+    <div class="ba-wrap reveal">
+      <div class="ba" id="ba">
+        <img class="before" src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?w=1000&q=80" alt="Before">
+        <img class="after" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1000&q=80" alt="After">
+        <span class="lbl b">Before</span><span class="lbl a">After</span>
+        <div class="handle"><div class="grip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m9 6-4 6 4 6m6-12 4 6-4 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      </div>
+      <p class="ba-hint">← Drag to compare →</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · WHO CAN GET THIS -->
+<section id="suitability">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Is it right for you?</span>
+      <h2 class="section-title">Who can get dental implants?</h2>
+    </div>
+    <div class="suit">
+      <div class="suit-col ok reveal">
+        <div class="top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Suitable for</div>
+        <div class="exp"><button>Adults with one or more missing teeth <span class="sign-i">+</span></button><div class="body"><p>Whether it's a single gap or several, implants restore each tooth individually without touching the healthy ones beside them.</p></div></div>
+        <div class="exp"><button>Healthy gums &amp; adequate jawbone <span class="sign-i">+</span></button><div class="body"><p>A stable foundation helps the implant integrate. Where bone is thin, a simple graft can often build it back first.</p></div></div>
+        <div class="exp"><button>People tired of loose dentures <span class="sign-i">+</span></button><div class="body"><p>Implant-supported teeth stay firmly in place — no adhesives, no slipping, no dietary limits.</p></div></div>
+        <div class="exp"><button>Non-smokers or those willing to pause <span class="sign-i">+</span></button><div class="body"><p>Healing is best when smoking is avoided around the procedure. We'll guide and support you through it.</p></div></div>
+      </div>
+      <div class="suit-col no reveal">
+        <div class="top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Needs review first</div>
+        <div class="exp"><button>Uncontrolled diabetes <span class="sign-i">+</span></button><div class="body"><p>Well-managed diabetes is usually fine. If blood sugar is uncontrolled, we'll stabilise it with your physician first.</p></div></div>
+        <div class="exp"><button>Heavy smokers <span class="sign-i">+</span></button><div class="body"><p>Smoking slows healing and raises implant failure risk. A cessation plan greatly improves outcomes.</p></div></div>
+        <div class="exp"><button>Growing children &amp; teenagers <span class="sign-i">+</span></button><div class="body"><p>Implants are placed once the jaw has fully matured. We'll recommend suitable interim options meanwhile.</p></div></div>
+        <div class="exp"><button>Severe untreated gum disease <span class="sign-i">+</span></button><div class="body"><p>Active periodontal disease is treated first, creating a healthy base before any implant is placed.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · DURATION -->
+<section id="duration">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The Timeline</span>
+      <h2 class="section-title">From first visit to final smile.</h2>
+    </div>
+    <div class="dur">
+      <div class="dstep reveal"><div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z" stroke="currentColor" stroke-width="1.6"/></svg></div><div class="t">30 min</div><div class="l">Consultation</div></div>
+      <div class="dstep reveal"><div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.6"/></svg></div><div class="t">1 hour</div><div class="l">Procedure</div></div>
+      <div class="dstep reveal"><div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.6"/></svg></div><div class="t">2 days</div><div class="l">Recovery</div></div>
+      <div class="dstep reveal"><div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m9 12 2 2 4-4M12 3 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="t">3 months</div><div class="l">Final result</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Questions</span>
+      <h2 class="section-title">Everything you're wondering.</h2>
+    </div>
+    <div class="faq">
+      <div class="q reveal"><button>Does it hurt?<span class="sn">+</span></button><div class="ans"><p>The procedure itself is virtually painless thanks to precise local anaesthesia and optional sedation. Most patients compare it to a simple filling and manage any mild soreness afterwards with over-the-counter relief.</p></div></div>
+      <div class="q reveal"><button>How long does an implant last?<span class="sn">+</span></button><div class="ans"><p>With good oral hygiene and regular check-ups, the titanium implant can last a lifetime. The ceramic crown on top typically lasts 15+ years before any consideration of renewal.</p></div></div>
+      <div class="q reveal"><button>Will insurance cover it?<span class="sn">+</span></button><div class="ans"><p>Many plans cover part of implant treatment, especially the crown or diagnostics. Our team will review your policy and give you a clear, itemised estimate before anything begins.</p></div></div>
+      <div class="q reveal"><button>How much does it cost?<span class="sn">+</span></button><div class="ans"><p>Cost depends on the number of implants and whether any bone grafting is needed. You'll receive transparent pricing at your consultation, with flexible instalment options available.</p></div></div>
+      <div class="q reveal"><button>Is it safe?<span class="sn">+</span></button><div class="ans"><p>Dental implants are one of the most researched and proven procedures in modern dentistry, with success rates around 98%. Guided digital planning and hospital-grade sterilization make it exceptionally safe in our hands.</p></div></div>
+      <div class="q reveal"><button>How soon can I eat normally?<span class="sn">+</span></button><div class="ans"><p>You can eat soft foods the same day and return to most normal foods within a few days. Full chewing strength returns once the implant has fully integrated with the bone.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · TESTIMONIALS -->
+<section id="testimonials" class="tst">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Patient Stories</span>
+      <h2 class="section-title">Smiles worth talking about.</h2>
+    </div>
+  </div>
+  <div class="tmarq" id="tmarq">
+    <div class="tcard"><div class="stars">★★★★★</div><p>"I was terrified of the pain — there was none. My implant was placed in under an hour and I ate dinner the same night. Life-changing."</p><div class="who"><i style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=70')"></i><div><b>Priya S.</b><small>Google review · Single implant</small></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"After years of loose dentures, my All-on-4 gave me a fixed set of teeth in one day. I can finally eat an apple again."</p><div class="who"><i class="vid" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=70')"></i><div><b>Rahul V.</b><small>Video review · Full arch</small></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"The 3D planning made me feel so safe — I saw exactly what would happen before it did. Flawless result."</p><div class="who"><i style="background-image:url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=70')"></i><div><b>Anitha R.</b><small>Photo review · Two implants</small></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Spotless clinic, warm team, zero pain. My new tooth is indistinguishable from the rest. Worth every rupee."</p><div class="who"><i style="background-image:url('https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=100&q=70')"></i><div><b>Suresh K.</b><small>Google review · Front tooth</small></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Dr. Nair explained everything patiently. Six months on, my implant feels completely natural. Highly recommend."</p><div class="who"><i class="vid" style="background-image:url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=70')"></i><div><b>Deepa M.</b><small>Video review · Molar implant</small></div></div></div>
+  </div>
+</section>
+
+<!-- 13 · SPECIALIST -->
+<section id="specialist">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Meet Your Specialist</span>
+      <h2 class="section-title">In the safest of hands.</h2>
+    </div>
+    <div class="spec reveal">
+      <div class="spec-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&q=80" alt="Dr. Arjun Nair"><span class="tag">Chief Implant Surgeon</span></div>
+      <div class="spec-body">
+        <h3>Dr. Arjun Nair</h3>
+        <div class="role">MDS, Oral Implantology · ITI Fellow</div>
+        <p class="desc">For fifteen years, Dr. Nair has placed thousands of implants with a gentle, unhurried approach patients travel across the region for. He blends surgical precision with genuine warmth — and a belief that no one should fear the dentist.</p>
+        <div class="spec-stats">
+          <div class="s"><div class="k">15+ yrs</div><div class="v">Experience</div></div>
+          <div class="s"><div class="k">6,000+</div><div class="v">Implants placed</div></div>
+          <div class="s"><div class="k">ITI Fellow</div><div class="v">Global certification</div></div>
+          <div class="s"><div class="k">3 languages</div><div class="v">English · Tamil · Hindi</div></div>
+        </div>
+        <a href="#book" class="btn btn-primary magnetic">Book a consultation <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 · RELATED -->
+<section id="related">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Explore More</span>
+      <h2 class="section-title">Related treatments.</h2>
+    </div>
+    <div class="rel-grid">
+      <a href="dental-implants.html" class="rel reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&q=80" alt="Implants"></div><div class="m"><h4>Implants</h4><span>Learn more →</span></div></a>
+      <a href="#" class="rel reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1581585095857-27f2c0dc1f97?w=400&q=80" alt="Crowns"></div><div class="m"><h4>Crowns</h4><span>Learn more →</span></div></a>
+      <a href="#" class="rel reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=400&q=80" alt="Smile Design"></div><div class="m"><h4>Smile Design</h4><span>Learn more →</span></div></a>
+      <a href="#" class="rel reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Braces"></div><div class="m"><h4>Braces</h4><span>Learn more →</span></div></a>
+      <a href="#" class="rel reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&q=80" alt="Whitening"></div><div class="m"><h4>Whitening</h4><span>Learn more →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 15 · FINAL CTA -->
+<section id="book">
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <span class="glow cg1"></span><span class="glow cg2"></span>
+      <span class="eyebrow center" style="justify-content:center">Your new smile starts here</span>
+      <h2>Ready to transform your smile?</h2>
+      <p>Book a private consultation with Dr. Nair. We'll answer every question, show you your plan in 3D, and give you a clear path forward — no pressure, ever.</p>
+      <div class="cta-actions">
+        <a href="#book" class="btn btn-primary magnetic">Book appointment <span class="arrow">→</span></a>
+        <a href="https://wa.me/919876543210" class="btn btn-wa magnetic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M3 21l1.6-4.2A8 8 0 1 1 8 20l-5 1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+        <a href="tel:+919876543210" class="btn btn-ghost magnetic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" stroke="currentColor" stroke-width="1.6"/></svg> Call now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- floating dock -->
+<div class="dock" id="dock">
+  <a href="#book" class="d-book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 2v4m8-4v4M4 9h16M6 21h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2Z" stroke="currentColor" stroke-width="1.7"/></svg><span>Book</span></a>
+  <a href="tel:+919876543210" class="d-call"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" stroke="currentColor" stroke-width="1.7"/></svg><span>Call</span></a>
+  <a href="https://wa.me/919876543210" class="d-wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 21l1.6-4.2A8 8 0 1 1 8 20l-5 1Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>WhatsApp</span></a>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 Nallur Dental &amp; Polyclinic · Dental Implants · <a href="index.html">Back to home</a></div>
+</footer>
+
+<!-- LIBS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+<script>
+/* Lenis */
+let lenis;
+if(window.Lenis){lenis=new Lenis({lerp:.09});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);}
+
+/* GSAP */
+if(window.gsap){
+  gsap.registerPlugin(ScrollTrigger);
+  if(lenis) lenis.on('scroll',ScrollTrigger.update);
+
+  gsap.utils.toArray('.reveal').forEach(el=>{
+    gsap.fromTo(el,{y:30,opacity:0},{y:0,opacity:1,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}});
+  });
+
+  /* hero split text */
+  const h1=document.querySelector('.hero h1');
+  if(h1){
+    const nodes=Array.from(h1.childNodes);h1.innerHTML='';
+    nodes.forEach(n=>{
+      if(n.nodeType===3){n.textContent.split(' ').forEach(w=>{if(!w)return;const s=document.createElement('span');s.className='word';s.style.display='inline-block';s.textContent=w+' ';h1.appendChild(s);});}
+      else{n.classList&&n.classList.add('word');if(n.style)n.style.display=n.tagName==='BR'?'block':'inline-block';h1.appendChild(n);}
+    });
+    gsap.from('.hero h1 .word',{y:40,opacity:0,duration:1,stagger:.06,ease:'power4.out',delay:.15});
+    gsap.from('.hero-badge,.hero .lead,.hero-actions',{y:22,opacity:0,duration:1,stagger:.12,delay:.5,ease:'power3.out'});
+    gsap.from('.hero-visual',{scale:.94,opacity:0,duration:1.2,delay:.3,ease:'power3.out'});
+  }
+
+  /* counters (supports decimals) */
+  gsap.utils.toArray('[data-count]').forEach(el=>{
+    const end=+el.dataset.count,suf=el.dataset.suffix||'',dec=+(el.dataset.dec||0),o={v:0};
+    ScrollTrigger.create({trigger:el,start:'top 92%',once:true,onEnter:()=>{
+      gsap.to(o,{v:end,duration:2,ease:'power2.out',onUpdate:()=>{el.textContent=o.v.toFixed(dec)+suf;}});
+    }});
+  });
+
+  /* parallax */
+  gsap.utils.toArray('[data-parallax]').forEach(el=>{
+    gsap.to(el,{yPercent:-(+el.dataset.parallax)*100,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  });
+
+  /* SVG path drawing for how-it-works line */
+  const path=document.getElementById('howPath');
+  if(path){
+    const len=path.getTotalLength();
+    path.style.strokeDasharray=len;path.style.strokeDashoffset=len;
+    gsap.to(path,{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.how-track',start:'top 75%',end:'bottom 60%',scrub:true}});
+    gsap.from('.how-step .node',{scale:.5,opacity:0,duration:.6,stagger:.12,ease:'back.out(1.6)',scrollTrigger:{trigger:'.how-track',start:'top 78%'}});
+  }
+}
+
+/* nav + progress */
+const nav=document.getElementById('nav'),dock=document.getElementById('dock');
+let lastY=0;
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  nav.classList.toggle('nav-scrolled',y>30);
+  document.getElementById('prog').style.width=(y/(document.body.scrollHeight-innerHeight)*100)+'%';
+  dock.classList.toggle('hide',y<400||y>document.body.scrollHeight-innerHeight-500);
+  lastY=y;
+},{passive:true});
+
+/* spotlight */
+const spot=document.getElementById('spot');
+window.addEventListener('mousemove',e=>{spot.style.setProperty('--mx',e.clientX+'px');spot.style.setProperty('--my',e.clientY+'px');});
+
+/* magnetic buttons */
+document.querySelectorAll('.magnetic').forEach(b=>{
+  b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`;});
+  b.addEventListener('mouseleave',()=>b.style.transform='');
+});
+
+/* sign card glow follow */
+document.querySelectorAll('.sign').forEach(c=>{
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--gx',(e.clientX-r.left)+'px');c.style.setProperty('--gy',(e.clientY-r.top)+'px');});
+});
+
+/* expandable suitability cards */
+document.querySelectorAll('.exp button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const ex=btn.parentElement,body=ex.querySelector('.body'),open=ex.classList.contains('open');
+    ex.parentElement.querySelectorAll('.exp').forEach(o=>{o.classList.remove('open');o.querySelector('.body').style.maxHeight=null;});
+    if(!open){ex.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+  });
+});
+
+/* FAQ accordion */
+document.querySelectorAll('.q button').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const q=b.parentElement,ans=q.querySelector('.ans'),open=q.classList.contains('open');
+    document.querySelectorAll('.q').forEach(o=>{o.classList.remove('open');o.querySelector('.ans').style.maxHeight=null;});
+    if(!open){q.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+  });
+});
+
+/* before / after slider */
+(function(){
+  const ba=document.getElementById('ba');if(!ba)return;
+  const after=ba.querySelector('.after'),handle=ba.querySelector('.handle');
+  let drag=false;
+  function set(x){
+    const r=ba.getBoundingClientRect();let p=(x-r.left)/r.width*100;p=Math.max(2,Math.min(98,p));
+    ba.style.setProperty('--split',p+'%');after.style.clipPath=`inset(0 0 0 ${p}%)`;handle.style.left=p+'%';
+  }
+  ba.addEventListener('mousedown',e=>{drag=true;set(e.clientX);});
+  window.addEventListener('mousemove',e=>{if(drag)set(e.clientX);});
+  window.addEventListener('mouseup',()=>drag=false);
+  ba.addEventListener('touchstart',e=>{drag=true;set(e.touches[0].clientX);},{passive:true});
+  ba.addEventListener('touchmove',e=>{if(drag)set(e.touches[0].clientX);},{passive:true});
+  ba.addEventListener('touchend',()=>drag=false);
+  set(ba.getBoundingClientRect().left+ba.getBoundingClientRect().width*.5);
+})();
+
+/* duplicate testimonials for seamless loop */
+(function(){const m=document.getElementById('tmarq');if(m)m.innerHTML+=m.innerHTML;})();
+
+/* anchor smooth scroll */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const t=document.querySelector(id);if(t){e.preventDefault();lenis?lenis.scrollTo(t,{offset:-90}):t.scrollIntoView({behavior:'smooth'});}}});
+});
+
+/* image fallback — never show a broken image */
+(function(){
+  const ph="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"400\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"%23F0FDFA\"/><stop offset=\"1\" stop-color=\"%23EEF7FF\"/></linearGradient></defs><rect width=\"600\" height=\"400\" fill=\"url(%23g)\"/><g fill=\"none\" stroke=\"%230F766E\" stroke-width=\"2\" opacity=\"0.55\"><path d=\"M300 150c-25 0-38 12-50 12s-25-12-36-2c-14 13-8 44 0 74 7 27 13 60 26 70 9 7 16-4 19-22 3-17 7-30 21-30s18 13 21 30c3 18 10 29 19 22 13-10 19-43 26-70 8-30 14-61 0-74-11-10-24 2-36 2s-25-12-50-12z\"/></g></svg>');
+  document.querySelectorAll('img').forEach(img=>{
+    img.addEventListener('error',function(){if(this.dataset.fb)return;this.dataset.fb=1;this.src=ph;},{once:true});
+  });
+})();
+
+/* background particles */
+(function(){
+  const c=document.getElementById('particles');if(!c)return;const x=c.getContext('2d');
+  let w,h,pts;
+  function rs(){w=c.width=innerWidth;h=c.height=innerHeight;pts=Array.from({length:Math.min(46,Math.floor(w/34))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+.6,dx:(Math.random()-.5)*.25,dy:(Math.random()-.5)*.25}));}
+  rs();addEventListener('resize',rs);
+  (function loop(){x.clearRect(0,0,w,h);pts.forEach(p=>{p.x+=p.dx;p.y+=p.dy;if(p.x<0||p.x>w)p.dx*=-1;if(p.y<0||p.y>h)p.dy*=-1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba(45,212,191,.35)';x.fill();});requestAnimationFrame(loop);})();
+})();
+</script>
+</body>
+</html>
